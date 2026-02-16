@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Tapestry&display=swap');
+body{
+    color: white;
+    background-color: #D8BFD8;
+    margin: 0;
+}
+
+.heading{
+    font-family: "Tapestry", serif;
+    font-weight: 400;
+    font-style: italic;
+    color: white;
+    
+}
+
+.container{
+    text-align: center;
+    margin-top: 80px;
+    padding: 0 15px;
+}
+
+.joke-box{
+    padding: 25px;
+    margin: 20px auto;
+    background-color: #EE82EE;
+    width: 100%;
+    max-width: 500px;
+    height: 100%;
+    max-height: 500px;
+    border: 12px black;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    transition: transform 0.2s ease;
+    font-family: "Comic Relief", system-ui;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.joke-box:hover{
+    transform: translateY(-5px);
+}
+
+.setup{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.delivery{
+    margin-top: 10px;
+    color: #bbbbbb;
+}
+
+button{
+    background: #800080;
+    color: white;
+    width: 100%;
+    max-width: 200px;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(76, 175, 239, 0.4);
+}
+
+button:hover {
+  background: #720e9e;
+}
+
+
+
+@media (max-width: 480px) {
+  .joke-box {
+    padding: 18px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  button {
+    font-size: 14px;
+  }
+}
